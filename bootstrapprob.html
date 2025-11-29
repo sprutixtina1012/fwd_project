@@ -1,0 +1,129 @@
+<html>
+<head>
+  <title>Bootstrap Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" 
+  rel="stylesheet">
+  <style>
+    body { background: beige; font-family: 'Poppins'; }
+    .quiz-box {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      max-width: 850px;
+      margin: auto;
+      margin-top: 40px;
+      box-shadow: 0 0 15px rgba(0,0,0,.2);
+    }
+    .next-btn {
+    background-color: black;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.next-btn:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+}
+
+.next-btn:active {
+    transform: scale(0.95);
+}
+.border
+{
+color:beige;
+background-color:black;
+
+font-family:'Times New Roman', Times, serif;
+font-display: auto;
+font-size: larger;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+}
+  </style>
+  <header>
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <div class="container">
+     <h3><div class="border" style="border-radius:17px 0px 17px">CMS</div></h3>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  </header>
+</head>
+<body>
+
+  <div class="quiz-box">
+    <h2 class="text-center fw-bold mb-4">Bootstrap Quiz</h2>
+
+    <form action="score.html" method="get">
+
+      <p><b>1. What is Bootstrap?</b></p>
+      <input type="radio" name="q1" value="correct"> A CSS Framework<br>
+      <input type="radio" name="q1" value="wrong"> A Programming Language<br><br>
+
+      <p><b>2. Bootstrap grid has how many columns?</b></p>
+      <input type="radio" name="q2" value="wrong"> 6<br>
+      <input type="radio" name="q2" value="correct"> 12<br><br>
+
+      <p><b>3. Which class makes an element full width?</b></p>
+      <input type="radio" name="q3" value="correct"> w-100<br>
+      <input type="radio" name="q3" value="wrong"> width-100<br><br>
+
+      <p><b>4. Which class adds padding?</b></p>
+      <input type="radio" name="q4" value="correct"> p-3<br>
+      <input type="radio" name="q4" value="wrong"> padding3<br><br>
+
+      <p><b>5. Which class makes a button blue?</b></p>
+      <input type="radio" name="q5" value="correct"> btn-primary<br>
+      <input type="radio" name="q5" value="wrong"> btn-blue<br><br>
+
+      <p><b>6. Which class creates a card?</b></p>
+      <input type="radio" name="q6" value="correct"> card<br>
+      <input type="radio" name="q6" value="wrong"> box-card<br><br>
+
+      <p><b>7. container-fluid means?</b></p>
+      <input type="radio" name="q7" value="correct"> 100% width always<br>
+      <input type="radio" name="q7" value="wrong"> Only mobile full<br><br>
+
+      <p><b>8. Which class is used for margin?</b></p>
+      <input type="radio" name="q8" value="correct"> m-3<br>
+      <input type="radio" name="q8" value="wrong"> margin-3<br><br>
+
+      <p><b>9. What does col-md-6 mean?</b></p>
+      <input type="radio" name="q9" value="correct"> 6 columns on medium and above<br>
+      <input type="radio" name="q9" value="wrong"> 6px width<br><br>
+
+      <p><b>10. Which class adds shadow?</b></p>
+      <input type="radio" name="q10" value="correct"> shadow<br>
+      <input type="radio" name="q10" value="wrong"> box-shadow<br><br>
+
+      <button class="btn btn-primary" type="submit">
+        Submit Quiz
+      </button>
+<a href="index.html" class="next-btn">Next</a>
+    </form>
+  </div>
+
+</body>
+</html>
+

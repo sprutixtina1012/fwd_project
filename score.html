@@ -1,0 +1,75 @@
+<html >
+<head>
+<title>Your Score</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #d9c7ff, #bfa5ff);
+        text-align: center;
+        padding-top: 80px;
+    }
+
+    .score-box {
+        background: white;
+        width: 70%;
+        max-width: 450px;
+        padding: 40px;
+        margin: auto;
+        border-radius: 25px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        animation: pop 0.6s ease-in-out;
+    }
+
+    @keyframes pop {
+        0% { transform: scale(0.5); opacity: 0; }
+        100% { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+        color: #5114c1;
+        font-size: 40px;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    #score {
+        font-size: 60px;
+        font-weight: 700;
+        color: #6d2ad9;
+        margin: 20px 0;
+    }
+
+    .btn {
+        background: #6d2ad9;
+        color: #fff;
+        padding: 12px 28px;
+        border-radius: 12px;
+        font-size: 18px;
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: .3s;
+        display: inline-block;
+        margin-top: 15px;
+    }
+
+    .btn:hover {
+        background: #4c1aa8;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="score-box">
+    <h1>Your Score</h1>
+    <div id="score">9 / 10</div>
+
+    <a href="congrats.html" class="btn">Continue</a>
+</div>
+</body>
+</html>
